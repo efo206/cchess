@@ -403,6 +403,130 @@ const COURSES_A = [
     ],
   },
   {
+    id: "englund",
+    name: "Englund-Gambit",
+    side: "b",
+    families: ["Englund Gambit"],
+    intro:
+      "Gegen 1.d4 opferst du mit 1…e5 sofort einen Bauern und stellst mit …De7 und …Db4+ viele Fallen. Wer sie nicht kennt, verliert schnell. Kennt Weiß die richtigen Züge, stehst du schlechter. Spiel es deshalb als Überraschung.",
+    lines: [
+      {
+        id: "falle",
+        name: "Die Hauptfalle: Matt in 8 Zügen",
+        intro:
+          "Der bekannteste Trick. Deckt Weiß den Turm mit 6.Lc3, gewinnst du mindestens den Turm und oft sofort die Partie.",
+        moves: `
+          d4 e5 {Das Gambit! Du bietest sofort einen Bauern an.}
+          dxe5 Nc6 {Entwickelt sich und greift e5 an.}
+          Nf3 Qe7 {Greift e5 noch einmal an und bereitet das Schach auf b4 vor.}
+          Bf4 Qb4+ {Schach, und zugleich sind der Läufer f4 und der Bauer b2 angegriffen.}
+          Bd2 Qxb2 {Bauer zurück, und der Turm a1 ist angegriffen.}
+          Bc3 Bb4 {Der entscheidende Zug! Der Läufer c3 ist an den König gefesselt und darf deine Dame nicht nehmen.}
+          Qd2 Bxc3 {Tauschen. Nimmt Weiß mit dem Springer, schlägst du den Turm auf a1.}
+          Qxc3 Qc1# {Matt! Die Dame d2 ist weg, und niemand bewacht mehr c1.}`,
+      },
+      {
+        id: "sc3",
+        name: "Weiß kennt die Falle: 6.Sc3",
+        intro:
+          "Die richtige Antwort von Weiß. Jetzt musst du genau spielen und deine Dame in Sicherheit bringen. Weiß steht besser, aber die Partie geht weiter.",
+        moves: `
+          d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2 Nc3 Bb4 {Der einzige gute Zug. Er bremst den Springer c3, der sonst nach b5 oder d5 springt.}
+          Rb1 Qa3 {Die Dame weicht aus und deckt den Läufer b4.}
+          Rb3 Qa5 {Noch einmal ausweichen. Der Läufer bleibt gedeckt.}
+          a3 Bxc3 {Tauschen, bevor der Läufer verloren geht.}
+          Bxc3 Qc5 {Raus aus dem Angriff des Läufers. Danach kommt …Sge7 und die Rochade.}`,
+      },
+      {
+        id: "sbd2",
+        name: "Weiß vergisst den Läufer",
+        intro: "Auf …Db4+ stellt Weiß oft den Springer nach d2. Dann nimmst du einfach den Läufer auf f4.",
+        moves: `
+          d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Nbd2 Qxf4 {Figur gewonnen! Der Läufer f4 war ungedeckt.}
+          e3 Qb4 {In Ruhe zurückziehen. Du hast eine Figur für einen Bauern mehr.}`,
+      },
+      {
+        id: "dd2",
+        name: "Weiß deckt mit der Dame: 5.Dd2",
+        intro:
+          "Auch die Dame auf d2 hilft Weiß nicht. Du nimmst b2 und fesselst danach die Dame an den König.",
+        moves: `
+          d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Qd2 Qxb2 {Nicht die Damen tauschen! Du nimmst den Bauern und greifst den Turm a1 an.}
+          Qc3 Bb4 {Die Dame ist an den König gefesselt und kann nicht auf b2 nehmen.}
+          Qxb4 Nxb4 {Dame gewonnen, für nur einen Läufer.}`,
+      },
+      {
+        id: "frueh-sc3",
+        name: "Weiß entwickelt sich mit 4.Sc3",
+        intro: "Deckt Weiß e5 nicht, holst du den Bauern zurück. Danach steht es ungefähr ausgeglichen.",
+        moves: `
+          d4 e5 dxe5 Nc6 Nf3 Qe7 Nc3 Nxe5 {Bauer zurück.}
+          Nxe5 Qxe5 {Zurückschlagen. Die Dame steht im Zentrum sicher.}
+          e4 Bb4 {Fesselt den Springer c3, der e4 deckt.}
+          Bd2 Nf6 {Entwickelt sich und greift e4 an.}
+          Bd3 d5 {Der Bauer e4 ist gefesselt und darf nicht schlagen. Danach rochierst du.}`,
+      },
+      {
+        id: "dd5",
+        name: "Weiß verteidigt mit 4.Dd5",
+        intro:
+          "Weiß hält den Bauern mit der Dame fest. Du gibst ihn ganz her und entwickelst dich dafür mit Tempo.",
+        moves: `
+          d4 e5 dxe5 Nc6 Nf3 Qe7 Qd5 f6 {Greift e5 noch einmal an.}
+          exf6 Nxf6 {Entwicklung mit Tempo: Die Dame d5 ist angegriffen.}
+          Qb3 d5 {Besetzt das Zentrum und öffnet den Läufer c8.}
+          Bg5 Bd7 {Macht die lange Rochade frei.}
+          e3 O-O-O {König sicher, und der Turm steht im Zentrum. Du hast einen Bauern weniger, aber aktive Figuren.}`,
+      },
+      {
+        id: "f4",
+        name: "Weiß deckt mit 3.f4",
+        intro: "Der Zug f4 schwächt den weißen König. Du öffnest die Stellung und nutzt die e-Linie.",
+        moves: `
+          d4 e5 dxe5 Nc6 f4 d6 {Öffnet Linien für deine Figuren.}
+          exd6 Bxd6 {Mit dem Läufer zurückschlagen. Er zielt auf f4.}
+          Nf3 Qe7 {Die Dame schaut die offene e-Linie hinunter zum König.}
+          e3 Bxf4 {Bauer zurück! Der Bauer e3 ist an den König gefesselt und darf nicht schlagen.}`,
+      },
+      {
+        id: "d5",
+        name: "Weiß schiebt vorbei: 2.d5",
+        intro:
+          "Weiß nimmt nicht an. Dein Läufer bekommt die schöne Diagonale nach f2, und dort schlägst du bald zu.",
+        moves: `
+          d4 e5 d5 Bc5 {Der Läufer zielt auf f2, den schwächsten Punkt von Weiß.}
+          e4 d6 {Deckt e5 und öffnet den Läufer c8.}
+          Nf3 Nf6 {Entwickelt sich und greift e4 an.}
+          Nc3 Ng4 {Springer und Läufer greifen zusammen f2 an. Nur der König deckt den Punkt.}
+          Be3 Nxe3 {Schlag den Verteidiger.}
+          fxe3 Bxe3 {Bauer gewonnen, und der weiße König findet kaum noch Schutz.}`,
+      },
+      {
+        id: "sf3",
+        name: "Weiß lehnt ab mit 2.Sf3",
+        intro: "Du jagst den Springer mit deinen Bauern über das Brett. Passt Weiß nicht auf, fängst du ihn.",
+        moves: `
+          d4 e5 Nf3 e4 {Vorbei mit Tempo. Der Springer muss ziehen.}
+          Ne5 d6 {Greift den Springer gleich wieder an.}
+          Nc4 d5 {Und noch einmal. Du gewinnst Raum mit jedem Zug.}
+          Ne5 f6 {Gefangen! Der Springer hat kein sicheres Feld mehr.}
+          Ng4 Bxg4 {Springer gewonnen.}`,
+      },
+      {
+        id: "e3",
+        name: "Weiß spielt ruhig mit 2.e3",
+        intro: "Weiß hält d4 einfach fest. Du tauschst, baust dich gesund auf und hast keine Probleme.",
+        moves: `
+          d4 e5 e3 exd4 {Tauschen. So hast du keinen Bauern geopfert.}
+          exd4 d5 {Besetzt das Zentrum und öffnet den Läufer c8.}
+          Nf3 Nf6 {Normale Entwicklung.}
+          Bd3 Bd6 {Der Läufer zielt auf den Königsflügel.}
+          O-O O-O {König in Sicherheit.}
+          Bg5 Bg4 {Fesselt den Springer f3, genau wie Weiß deinen. Es steht ausgeglichen.}`,
+      },
+    ],
+  },
+  {
     id: "alapin",
     name: "Gegen Sizilianisch: Alapin",
     side: "w",
@@ -943,5 +1067,6 @@ export const OPENING_COURSES = [
     "alapin",
     "london",
     "koenigsindisch",
+    "englund",
   ].map((item) => COURSES_A.find((entry) => entry.id === item)),
 ];

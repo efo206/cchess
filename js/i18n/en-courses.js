@@ -101,6 +101,39 @@ export default {
   "Weiß spielt ruhig mit e3": "White plays quietly with e3",
   "Ohne c4 hat Weiß wenig Druck. Du baust dich auf und spielst …e5.":
     "Without c4 White has little pressure. You complete your setup and play …e5.",
+  "Englund-Gambit": "Englund Gambit",
+  "Gegen 1.d4 opferst du mit 1…e5 sofort einen Bauern und stellst mit …De7 und …Db4+ viele Fallen. Wer sie nicht kennt, verliert schnell. Kennt Weiß die richtigen Züge, stehst du schlechter. Spiel es deshalb als Überraschung.":
+    "Against 1.d4 you sacrifice a pawn right away with 1…e5 and set many traps with …Qe7 and …Qb4+. Anyone who does not know them loses quickly. If White knows the right moves, you are worse. So play it as a surprise.",
+  "Die Hauptfalle: Matt in 8 Zügen": "The main trap: mate in 8 moves",
+  "Der bekannteste Trick. Deckt Weiß den Turm mit 6.Lc3, gewinnst du mindestens den Turm und oft sofort die Partie.":
+    "The best-known trick. If White protects the rook with 6.Bc3, you win at least the rook and often the game on the spot.",
+  "Weiß kennt die Falle: 6.Sc3": "White knows the trap: 6.Nc3",
+  "Die richtige Antwort von Weiß. Jetzt musst du genau spielen und deine Dame in Sicherheit bringen. Weiß steht besser, aber die Partie geht weiter.":
+    "White’s correct reply. Now you have to play accurately and bring your queen to safety. White is better, but the game goes on.",
+  "Weiß vergisst den Läufer": "White forgets the bishop",
+  "Auf …Db4+ stellt Weiß oft den Springer nach d2. Dann nimmst du einfach den Läufer auf f4.":
+    "Against …Qb4+ White often puts the knight on d2. Then you simply take the bishop on f4.",
+  "Weiß deckt mit der Dame: 5.Dd2": "White blocks with the queen: 5.Qd2",
+  "Auch die Dame auf d2 hilft Weiß nicht. Du nimmst b2 und fesselst danach die Dame an den König.":
+    "The queen on d2 does not help White either. You take b2 and then pin the queen to the king.",
+  "Weiß entwickelt sich mit 4.Sc3": "White develops with 4.Nc3",
+  "Deckt Weiß e5 nicht, holst du den Bauern zurück. Danach steht es ungefähr ausgeglichen.":
+    "If White does not protect e5, you win the pawn back. After that the position is roughly equal.",
+  "Weiß verteidigt mit 4.Dd5": "White defends with 4.Qd5",
+  "Weiß hält den Bauern mit der Dame fest. Du gibst ihn ganz her und entwickelst dich dafür mit Tempo.":
+    "White holds on to the pawn with the queen. You give it up for good and develop with tempo in return.",
+  "Weiß deckt mit 3.f4": "White protects with 3.f4",
+  "Der Zug f4 schwächt den weißen König. Du öffnest die Stellung und nutzt die e-Linie.":
+    "The move f4 weakens the white king. You open the position and use the e-file.",
+  "Weiß schiebt vorbei: 2.d5": "White pushes past: 2.d5",
+  "Weiß nimmt nicht an. Dein Läufer bekommt die schöne Diagonale nach f2, und dort schlägst du bald zu.":
+    "White does not accept. Your bishop gets the fine diagonal to f2, and that is where you soon strike.",
+  "Weiß lehnt ab mit 2.Sf3": "White declines with 2.Nf3",
+  "Du jagst den Springer mit deinen Bauern über das Brett. Passt Weiß nicht auf, fängst du ihn.":
+    "You chase the knight across the board with your pawns. If White is careless, you trap it.",
+  "Weiß spielt ruhig mit 2.e3": "White plays quietly with 2.e3",
+  "Weiß hält d4 einfach fest. Du tauschst, baust dich gesund auf und hast keine Probleme.":
+    "White simply holds d4. You trade, set up soundly and have no problems.",
   "Gegen Sizilianisch: Alapin": "Against the Sicilian: Alapin",
   "Gegen 1…c5 spielst du mit 2.c3 deinen gewohnten Plan: c3 und d4 für ein starkes Zentrum.":
     "Against 1…c5 you play your usual plan with 2.c3: c3 and d4 for a strong center.",
@@ -432,6 +465,66 @@ export default {
   "Kontrolliert e5 und bereitet den Gegenstoß vor.": "Controls e5 and prepares the counterstrike.",
   "Bereitet …e5 vor.": "Prepares …e5.",
   "Gleichstand im Zentrum, deine Stellung ist gesund.": "Equal in the center, your position is healthy.",
+  "Das Gambit! Du bietest sofort einen Bauern an.": "The gambit! You offer a pawn right away.",
+  "Entwickelt sich und greift e5 an.": "Develops and attacks e5.",
+  "Greift e5 noch einmal an und bereitet das Schach auf b4 vor.":
+    "Attacks e5 once more and prepares the check on b4.",
+  "Schach, und zugleich sind der Läufer f4 und der Bauer b2 angegriffen.":
+    "Check, and at the same time the bishop on f4 and the pawn on b2 are attacked.",
+  "Bauer zurück, und der Turm a1 ist angegriffen.": "Pawn back, and the rook on a1 is attacked.",
+  "Der entscheidende Zug! Der Läufer c3 ist an den König gefesselt und darf deine Dame nicht nehmen.":
+    "The decisive move! The bishop on c3 is pinned to the king and cannot take your queen.",
+  "Tauschen. Nimmt Weiß mit dem Springer, schlägst du den Turm auf a1.":
+    "Trade. If White takes with the knight, you take the rook on a1.",
+  "Matt! Die Dame d2 ist weg, und niemand bewacht mehr c1.":
+    "Mate! The queen has left d2, and nobody guards c1 any more.",
+  "Der einzige gute Zug. Er bremst den Springer c3, der sonst nach b5 oder d5 springt.":
+    "The only good move. It holds back the knight on c3, which otherwise jumps to b5 or d5.",
+  "Die Dame weicht aus und deckt den Läufer b4.": "The queen steps aside and protects the bishop on b4.",
+  "Noch einmal ausweichen. Der Läufer bleibt gedeckt.": "Step aside once more. The bishop stays protected.",
+  "Tauschen, bevor der Läufer verloren geht.": "Trade before the bishop is lost.",
+  "Raus aus dem Angriff des Läufers. Danach kommt …Sge7 und die Rochade.":
+    "Out of the bishop’s attack. Next come …Nge7 and castling.",
+  "Figur gewonnen! Der Läufer f4 war ungedeckt.": "You won a piece! The bishop on f4 was unprotected.",
+  "In Ruhe zurückziehen. Du hast eine Figur für einen Bauern mehr.":
+    "Retreat calmly. You are a piece up for a pawn.",
+  "Nicht die Damen tauschen! Du nimmst den Bauern und greifst den Turm a1 an.":
+    "Don’t trade queens! You take the pawn and attack the rook on a1.",
+  "Die Dame ist an den König gefesselt und kann nicht auf b2 nehmen.":
+    "The queen is pinned to the king and cannot take on b2.",
+  "Dame gewonnen, für nur einen Läufer.": "Queen won, for just one bishop.",
+  "Bauer zurück.": "Pawn back.",
+  "Zurückschlagen. Die Dame steht im Zentrum sicher.": "Take back. The queen is safe in the center.",
+  "Fesselt den Springer c3, der e4 deckt.": "Pins the knight on c3 that protects e4.",
+  "Der Bauer e4 ist gefesselt und darf nicht schlagen. Danach rochierst du.":
+    "The pawn on e4 is pinned and cannot take. Next you castle.",
+  "Greift e5 noch einmal an.": "Attacks e5 once more.",
+  "Entwicklung mit Tempo: Die Dame d5 ist angegriffen.":
+    "Development with tempo: the queen on d5 is attacked.",
+  "Besetzt das Zentrum und öffnet den Läufer c8.": "Occupies the center and opens the bishop on c8.",
+  "Macht die lange Rochade frei.": "Clears the way for castling long.",
+  "König sicher, und der Turm steht im Zentrum. Du hast einen Bauern weniger, aber aktive Figuren.":
+    "King safe, and the rook is in the center. You are a pawn down, but your pieces are active.",
+  "Öffnet Linien für deine Figuren.": "Opens lines for your pieces.",
+  "Mit dem Läufer zurückschlagen. Er zielt auf f4.": "Take back with the bishop. It aims at f4.",
+  "Die Dame schaut die offene e-Linie hinunter zum König.":
+    "The queen looks down the open e-file at the king.",
+  "Bauer zurück! Der Bauer e3 ist an den König gefesselt und darf nicht schlagen.":
+    "Pawn back! The pawn on e3 is pinned to the king and cannot take.",
+  "Der Läufer zielt auf f2, den schwächsten Punkt von Weiß.": "The bishop aims at f2, White’s weakest point.",
+  "Deckt e5 und öffnet den Läufer c8.": "Protects e5 and opens the bishop on c8.",
+  "Springer und Läufer greifen zusammen f2 an. Nur der König deckt den Punkt.":
+    "Knight and bishop attack f2 together. Only the king protects that square.",
+  "Schlag den Verteidiger.": "Take the defender.",
+  "Bauer gewonnen, und der weiße König findet kaum noch Schutz.":
+    "Pawn won, and the white king hardly finds shelter any more.",
+  "Greift den Springer gleich wieder an.": "Attacks the knight again right away.",
+  "Und noch einmal. Du gewinnst Raum mit jedem Zug.": "And once more. You gain space with every move.",
+  "Gefangen! Der Springer hat kein sicheres Feld mehr.": "Trapped! The knight has no safe square left.",
+  "Springer gewonnen.": "Knight won.",
+  "Tauschen. So hast du keinen Bauern geopfert.": "Trade. This way you have not sacrificed a pawn.",
+  "Fesselt den Springer f3, genau wie Weiß deinen. Es steht ausgeglichen.":
+    "Pins the knight on f3, just as White pins yours. The position is equal.",
   "Wie immer: Zentrum besetzen.": "As always: occupy the center.",
   "Bereitet d4 vor. Nach …cxd4 schlägst du mit dem Bauern zurück.":
     "Prepares d4. After …cxd4 you take back with the pawn.",
